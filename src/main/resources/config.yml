@@ -1,0 +1,21 @@
+# Cooldowns (seconds)
+cooldown:
+  skill1: 3
+  skill2: 15
+  skill3: 2
+
+skill1:
+  launch-velocity: 1.0          # higher = launches higher/harder
+  fall-protection-seconds: 6    # fall damage protection after using the skill (0 = off)
+
+skill2:
+  radius: 5.0
+  duration-ticks: 100       # 100 = 5 seconds
+  strike-interval-ticks: 20 # how often (in ticks) to check for lightning strikes
+  strike-chance: 0.6        # chance to strike each target per check (intermittent)
+
+skill3:
+  kills-required: 5
+
+ceremony:
+  seconds: 300   # seconds the Mace floats above the table after crafting before dropping (300 = 5 minutes)

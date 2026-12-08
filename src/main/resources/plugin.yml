@@ -1,0 +1,15 @@
+name: LightningMace
+version: '${project.version}'
+main: th.lightningmace.LightningMace
+api-version: '1.21'
+description: Lightning Mace with 3 skills
+commands:
+  lightningmace:
+    description: Lightning Mace commands
+    usage: /lightningmace <give|reset|resetcraft|status> [player]
+    aliases: [lmace]
+    permission: lightningmace.admin
+permissions:
+  lightningmace.admin:
+    description: Give the mace / reset kills
+    default: op
